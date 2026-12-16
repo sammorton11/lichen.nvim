@@ -123,3 +123,4 @@ require("lualine").setup({ options = { theme = "lichen" } })
 Works with Treesitter, LSP semantic tokens (zls), diagnostics, gitsigns,
 telescope, nvim-cmp, blink.cmp, which-key, neo-tree, oil and indent-blankline.
 # lichen.nvim
+# lichen.nvim
